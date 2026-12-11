@@ -19,8 +19,9 @@ Suggested username if free: `fahadsabah` → **`https://fahadsabah.github.io/`**
 Edit `index.html` and replace `YOUR_USERNAME` only if you change repo/links (Scholar/ORCID already set).
 
 ## Page contents
-- `index.html` — photo, research, appointments, selected pubs, teaching, service
-- `publications.html` — year-wise list (auto-synced from Semantic Scholar)
+- `index.html` — rail layout (inspired by [mumairhassan.github.io](https://mumairhassan.github.io/)): sticky profile rail, punchy hero, metrics, focus cards, experience, projects, selected pubs, teaching
+- `publications.html` — year-wise list (auto-synced from Semantic Scholar), same rail chrome
+- `styles.css` — Newsreader + IBM Plex, teal/ink palette, sticky left rail on desktop
 - `photo.jpg` — profile portrait
 - `sync_publications_ss.py` — rebuild publications from Semantic Scholar author `152567681`
 - `.github/workflows/sync-publications.yml` — weekly + manual sync
